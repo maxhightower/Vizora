@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vizora</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="bar">
+    <div class="brand">Vizora</div>
+    <div class="controls">
+      <div class="group">
+        <input id="url" type="text" placeholder="open a site, e.g. dribbble.com" />
+        <button id="open">Open browser</button>
+        <button id="capture" class="accent">Capture page</button>
+      </div>
+      <div class="group">
+        <input id="prompt" type="text" placeholder="generate from a prompt…" />
+        <button id="generate">Generate</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div id="status" class="status" hidden></div>
+    <div id="empty" class="empty" hidden>
+      Your portfolio is empty. Open a site and capture it, or generate an image.
+    </div>
+    <div id="feed" class="feed"></div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
